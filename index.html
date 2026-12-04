@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110d">
+  <title>CYBER RAJ | WhatsApp Bot</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">CR</span><span>CYBER <b>RAJ</b><small>WHATSAPP AUTOMATION</small></span></a>
+    <span class="live"><i></i> SYSTEM ONLINE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">NEXT-GEN MESSAGING CONTROL</div>
+      <h1>CYBER RAJ<br><span>WHATSAPP BOT</span></h1>
+      <p>স্মার্ট মেসেজিং, অটোমেশন এবং সহজ ড্যাশবোর্ড—এক জায়গায়।</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#connect">কানেকশন সেটআপ <span>↗</span></a>
+        <a class="btn secondary" href="#admin">অ্যাডমিন প্যানেল</a>
+      </div>
+      <div class="notice"><b>নোট:</b> এই ভার্সনটি Meta WhatsApp Cloud API ব্যবহার করে। এটি QR বা Pairing Code দিয়ে ব্যক্তিগত WhatsApp অ্যাকাউন্ট লিংক করে না।</div>
+    </section>
+
+    <section class="stats">
+      <article class="stat"><span>PLATFORM</span><strong>WhatsApp</strong><small>Cloud API</small></article>
+      <article class="stat"><span>HOSTING</span><strong>Render</strong><small>Node.js service</small></article>
+      <article class="stat"><span>MODE</span><strong>Auto Reply</strong><small>Webhook enabled</small></article>
+    </section>
+
+    <section id="connect" class="panel">
+      <div class="section-head"><div><div class="eyebrow">01 / CONNECTION</div><h2>WhatsApp কানেকশন</h2></div><span class="tag">META CLOUD API</span></div>
+      <p class="muted">Render-এর Environment Variables-এ Meta থেকে পাওয়া তথ্য যোগ করলে webhook ও auto-reply কাজ করবে। কোনো Token এই পেজে লিখবে না।</p>
+      <div class="steps">
+        <div><b>01</b><span><strong>Meta Developer App</strong><small>WhatsApp product যোগ করে একটি Business phone number সেটআপ করো।</small></span></div>
+        <div><b>02</b><span><strong>Render Environment</strong><small>WHATSAPP_TOKEN, PHONE_NUMBER_ID ও VERIFY_TOKEN যোগ করো।</small></span></div>
+        <div><b>03</b><span><strong>Webhook</strong><small>Callback URL: https://YOUR-APP.onrender.com/webhook</small></span></div>
+      </div>
+      <div class="callout">QR / Pairing Code: অফিসিয়াল Cloud API-তে এই ধরনের ডিভাইস-লিংক লগইন নেই। ব্যক্তিগত WhatsApp-এর অননুমোদিত session automation অ্যাকাউন্ট ঝুঁকিতে ফেলতে পারে।</div>
+    </section>
+
+    <section id="admin" class="panel">
+      <div class="section-head"><div><div class="eyebrow">02 / CONTROL CENTER</div><h2>Admin Dashboard</h2></div><span class="tag">PRIVATE</span></div>
+      <div class="admin-form">
+        <label for="password">Admin password</label>
+        <input id="password" type="password" placeholder="Render ADMIN_PASSWORD">
+        <button id="load" class="btn primary">Load status</button>
+      </div>
+      <div id="status" class="status-box">অ্যাডমিন পাসওয়ার্ড দিয়ে Status Load করো।</div>
+    </section>
+  </main>
+  <footer>© 2026 CYBER RAJ BOT <span>BUILT FOR RENDER</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
